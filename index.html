@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eduardo Matos — Cientista de Dados. Projetos end-to-end em produção: detecção de fraudes, previsão de receita e pipelines ETL." />
+  <title>Eduardo Matos · Cientista de Dados</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">[</span>
+        EM
+        <span class="logo-bracket">]</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#tecnologias" class="nav-link">Skills</a></li>
+        <li><a href="#projetos" class="nav-link">Projetos</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="https://github.com/edudatalytics" target="_blank" rel="noopener" class="btn btn-outline nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Animated grid background -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <!-- Left: text -->
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponível para projetos
+        </div>
+
+        <h1 class="hero-name">
+          Eduardo<br />
+          <span class="hero-name-accent">Matos</span>
+        </h1>
+
+        <div class="hero-title">
+          <span class="title-prefix">{'</span>
+          <span class="typed-text" id="typed-text"></span>
+          <span class="typed-cursor">|</span>
+          <span class="title-suffix">'}</span>
+        </div>
+
+        <p class="hero-description">
+          Transformo dados em soluções de ML que geram impacto real em produção.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="97.7">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">ROC-AUC</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number" data-target="3.9">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">MAPE</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number" data-target="80">0</span>
+            <span class="stat-unit">k</span>
+            <span class="stat-label">Economia R$</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">
+            Ver Projetos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+        </div>
+      </div>
+
+      <!-- Right: avatar visual -->
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="avatar-ring">
+          <div class="avatar-orbit orbit-1" aria-hidden="true">
+            <div class="orbit-dot" style="--angle:0deg"><span>PY</span></div>
+            <div class="orbit-dot" style="--angle:72deg"><span>SQL</span></div>
+            <div class="orbit-dot" style="--angle:144deg"><span>ML</span></div>
+            <div class="orbit-dot" style="--angle:216deg"><span>API</span></div>
+            <div class="orbit-dot" style="--angle:288deg"><span>DS</span></div>
+          </div>
+          <div class="avatar-core">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="avatar-svg" aria-label="Avatar ilustrativo de Cientista de Dados">
+              <!-- Head -->
+              <circle cx="60" cy="42" r="22" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <circle cx="60" cy="42" r="16" fill="var(--color-bg-card)" stroke="var(--color-primary)" stroke-width="1"/>
+              <!-- Face features -->
+              <circle cx="53" cy="40" r="2.5" fill="var(--color-primary)"/>
+              <circle cx="67" cy="40" r="2.5" fill="var(--color-primary)"/>
+              <path d="M54 47 Q60 51 66 47" stroke="var(--color-accent)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              <!-- Shoulders / body -->
+              <path d="M30 90 Q30 72 60 72 Q90 72 90 90" fill="var(--color-primary)" opacity="0.12" stroke="var(--color-primary)" stroke-width="1.5"/>
+              <!-- Laptop/screen -->
+              <rect x="42" y="74" width="36" height="24" rx="3" fill="var(--color-bg-card)" stroke="var(--color-primary)" stroke-width="1"/>
+              <rect x="44" y="76" width="32" height="18" rx="2" fill="var(--color-primary)" opacity="0.08"/>
+              <!-- Code lines on screen -->
+              <line x1="46" y1="79" x2="56" y2="79" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="46" y1="82" x2="62" y2="82" stroke="var(--color-primary)" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+              <line x1="46" y1="85" x2="58" y2="85" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+              <line x1="46" y1="88" x2="64" y2="88" stroke="var(--color-primary)" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+              <!-- Chart bars inside screen -->
+              <rect x="64" y="85" width="4" height="7" rx="1" fill="var(--color-accent)" opacity="0.8"/>
+              <rect x="69" y="81" width="4" height="11" rx="1" fill="var(--color-primary)" opacity="0.8"/>
+              <rect x="74" y="83" width="4" height="9" rx="1" fill="var(--color-accent)" opacity="0.6"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Floating tags -->
+        <div class="float-tag tag-1">Random Forest</div>
+        <div class="float-tag tag-2">FastAPI</div>
+        <div class="float-tag tag-3">MLflow</div>
+        <div class="float-tag tag-4">Scikit-learn</div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SOBRE MIM
+  ═══════════════════════════════════════════ -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// sobre_mim</span>
+        <h2 class="section-title">Quem sou eu</h2>
+      </div>
+
+      <div class="sobre-grid">
+        <!-- Bio card -->
+        <div class="sobre-bio glass-card" data-aos="fade-right">
+          <div class="bio-terminal">
+            <div class="terminal-bar">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="t-filename">eduardo.bio</span>
+            </div>
+            <div class="terminal-body">
+              <p class="terminal-line"><span class="t-key">name</span><span class="t-eq"> = </span><span class="t-str">"Eduardo Matos"</span></p>
+              <p class="terminal-line"><span class="t-key">role</span><span class="t-eq"> = </span><span class="t-str">"Cientista de Dados"</span></p>
+              <p class="terminal-line"><span class="t-key">location</span><span class="t-eq"> = </span><span class="t-str">"Formiga, MG — BR"</span></p>
+              <p class="terminal-line terminal-space">&nbsp;</p>
+              <p class="terminal-line terminal-comment"># Missão</p>
+              <p class="terminal-line terminal-bio">
+                Cientista de Dados com projetos end-to-end em produção: detecção de fraudes (<strong>ROC-AUC 97.7%</strong>, economia R$80k), previsão de receita com API REST (<strong>MAPE 3.9%</strong>) e pipeline ETL com 30+ features em SQL. Construo soluções completas — da análise exploratória ao deploy.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards de destaque -->
+        <div class="sobre-highlights" data-aos="fade-left">
+          <div class="highlight-card glass-card">
+            <div class="hc-icon">🎯</div>
+            <div class="hc-content">
+              <h3>End-to-End</h3>
+              <p>Da coleta de dados ao deploy em produção com monitoramento via MLflow.</p>
+            </div>
+          </div>
+          <div class="highlight-card glass-card">
+            <div class="hc-icon">🚀</div>
+            <div class="hc-content">
+              <h3>Produção Real</h3>
+              <p>APIs RESTful com FastAPI, modelos servidos e resultados mensuráveis.</p>
+            </div>
+          </div>
+          <div class="highlight-card glass-card">
+            <div class="hc-icon">📊</div>
+            <div class="hc-content">
+              <h3>Impacto em Negócio</h3>
+              <p>Modelos que economizam R$80k e previsões com MAPE de 3.9%.</p>
+            </div>
+          </div>
+          <div class="highlight-card glass-card">
+            <div class="hc-icon">🎓</div>
+            <div class="hc-content">
+              <h3>Formação Ativa</h3>
+              <p>Data Science (EBAC) + ADS (Unicesumar) + inglês em andamento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TECNOLOGIAS
+  ═══════════════════════════════════════════ -->
+  <section class="tecnologias" id="tecnologias">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// stack_tecnologico</span>
+        <h2 class="section-title">Tecnologias</h2>
+      </div>
+
+      <div class="tech-grid" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Categoria: Machine Learning -->
+        <div class="tech-category glass-card">
+          <div class="tc-header">
+            <span class="tc-icon">🤖</span>
+            <h3>Machine Learning</h3>
+          </div>
+          <div class="tc-pills">
+            <span class="pill pill-primary">Scikit-learn</span>
+            <span class="pill pill-primary">XGBoost</span>
+            <span class="pill pill-primary">Random Forest</span>
+            <span class="pill pill-primary">MLflow</span>
+            <span class="pill pill-primary">Streamlit</span>
+          </div>
+        </div>
+
+        <!-- Categoria: Linguagens -->
+        <div class="tech-category glass-card">
+          <div class="tc-header">
+            <span class="tc-icon">💻</span>
+            <h3>Linguagens</h3>
+          </div>
+          <div class="tc-pills">
+            <span class="pill pill-accent">Python</span>
+            <span class="pill pill-accent">SQL</span>
+            <span class="pill pill-accent">HTML/CSS</span>
+            <span class="pill pill-accent">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Categoria: Dados -->
+        <div class="tech-category glass-card">
+          <div class="tc-header">
+            <span class="tc-icon">📦</span>
+            <h3>Dados & Análise</h3>
+          </div>
+          <div class="tc-pills">
+            <span class="pill pill-secondary">Pandas</span>
+            <span class="pill pill-secondary">NumPy</span>
+            <span class="pill pill-secondary">Matplotlib</span>
+            <span class="pill pill-secondary">Seaborn</span>
+            <span class="pill pill-secondary">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Categoria: Deploy -->
+        <div class="tech-category glass-card">
+          <div class="tc-header">
+            <span class="tc-icon">⚡</span>
+            <h3>Deploy & APIs</h3>
+          </div>
+          <div class="tc-pills">
+            <span class="pill pill-primary">FastAPI</span>
+            <span class="pill pill-primary">Docker</span>
+            <span class="pill pill-primary">GitHub Actions</span>
+            <span class="pill pill-primary">Git</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Barra de proficiência -->
+      <div class="proficiency" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="prof-title">Nível de Proficiência</h3>
+        <div class="prof-bars">
+          <div class="prof-bar">
+            <div class="pb-label"><span>Python</span><span class="pb-percent" data-val="92">0%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="92"></div></div>
+          </div>
+          <div class="prof-bar">
+            <div class="pb-label"><span>SQL</span><span class="pb-percent" data-val="85">0%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="85"></div></div>
+          </div>
+          <div class="prof-bar">
+            <div class="pb-label"><span>Scikit-learn / ML</span><span class="pb-percent" data-val="88">0%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="88"></div></div>
+          </div>
+          <div class="prof-bar">
+            <div class="pb-label"><span>FastAPI / Deploy</span><span class="pb-percent" data-val="78">0%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="78"></div></div>
+          </div>
+          <div class="prof-bar">
+            <div class="pb-label"><span>MLflow / MLOps</span><span class="pb-percent" data-val="75">0%</span></div>
+            <div class="pb-track"><div class="pb-fill" data-width="75"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROJETOS
+  ═══════════════════════════════════════════ -->
+  <section class="projetos" id="projetos">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// projetos_em_producao</span>
+        <h2 class="section-title">Projetos</h2>
+        <p class="section-desc">Soluções end-to-end com impacto real em produção</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- ── Projeto 1: Fraud Detection ── -->
+        <article class="project-card glass-card featured" data-aos="fade-up" data-aos-delay="0">
+          <div class="pc-header">
+            <div class="pc-icon-wrap">
+              <span class="pc-icon">🔍</span>
+            </div>
+            <div class="pc-badges">
+              <span class="badge badge-featured">⭐ Destaque</span>
+              <span class="badge badge-prod">Em Produção</span>
+            </div>
+          </div>
+
+          <div class="pc-body">
+            <h3 class="pc-title">Credit Card Fraud Detection</h3>
+            <p class="pc-desc">
+              Sistema de ML para detecção de fraudes em transações de cartão de crédito. 
+              Random Forest com engenharia de features avançada, deploy via Streamlit e 
+              rastreamento de experimentos com MLflow.
+            </p>
+
+            <div class="pc-metrics">
+              <div class="metric">
+                <span class="metric-val">97.7%</span>
+                <span class="metric-label">ROC-AUC</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">R$80k</span>
+                <span class="metric-label">Economia Est.</span>
+              </div>
+            </div>
+
+            <div class="pc-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Random Forest</span>
+              <span class="tag">MLflow</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Pandas</span>
+            </div>
+          </div>
+
+          <div class="pc-footer">
+            <a href="https://github.com/edudatalytics/credit-card-fraud-detection" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              Ver no GitHub
+            </a>
+            <a href="https://github.com/edudatalytics/credit-card-fraud-detection#readme" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Documentação →</a>
+          </div>
+        </article>
+
+        <!-- ── Projeto 2: Olist Revenue Forecast ── -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="pc-header">
+            <div class="pc-icon-wrap">
+              <span class="pc-icon">📈</span>
+            </div>
+            <div class="pc-badges">
+              <span class="badge badge-prod">Em Produção</span>
+              <span class="badge badge-api">REST API</span>
+            </div>
+          </div>
+
+          <div class="pc-body">
+            <h3 class="pc-title">Olist Revenue Forecast</h3>
+            <p class="pc-desc">
+              Pipeline end-to-end de previsão de receita para e-commerce: SQL → EDA → 
+              Feature Engineering → ML → API REST com FastAPI em produção. 
+              MAPE de apenas 3.9% em dados out-of-sample.
+            </p>
+
+            <div class="pc-metrics">
+              <div class="metric">
+                <span class="metric-val">3.9%</span>
+                <span class="metric-label">MAPE</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">E2E</span>
+                <span class="metric-label">Pipeline</span>
+              </div>
+            </div>
+
+            <div class="pc-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">SQL</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">EDA</span>
+            </div>
+          </div>
+
+          <div class="pc-footer">
+            <a href="https://github.com/edudatalytics/olist-revenue-forecast" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              Ver no GitHub
+            </a>
+            <a href="https://github.com/edudatalytics/olist-revenue-forecast#readme" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Documentação →</a>
+          </div>
+        </article>
+
+        <!-- ── Projeto 3: Drowsiness Detection ── -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="pc-header">
+            <div class="pc-icon-wrap">
+              <span class="pc-icon">👁️</span>
+            </div>
+            <div class="pc-badges">
+              <span class="badge badge-cv">Computer Vision</span>
+            </div>
+          </div>
+
+          <div class="pc-body">
+            <h3 class="pc-title">Drowsiness Detection</h3>
+            <p class="pc-desc">
+              Sistema de detecção de sonolência em tempo real usando visão computacional. 
+              Analisa padrões dos olhos via landmarks faciais com OpenCV e MediaPipe 
+              para alertas automáticos de segurança.
+            </p>
+
+            <div class="pc-tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">MediaPipe</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">NumPy</span>
+            </div>
+          </div>
+
+          <div class="pc-footer">
+            <a href="https://github.com/edudatalytics/drowsiness-detection" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              Ver no GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- ── Projeto 4: SQL Engajamento ── -->
+        <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="pc-header">
+            <div class="pc-icon-wrap">
+              <span class="pc-icon">🗄️</span>
+            </div>
+            <div class="pc-badges">
+              <span class="badge badge-sql">SQL / ETL</span>
+            </div>
+          </div>
+
+          <div class="pc-body">
+            <h3 class="pc-title">SQL Análise de Engajamento</h3>
+            <p class="pc-desc">
+              Pipeline ETL em SQL puro com 30+ features para análise de engajamento 
+              de clientes. CTEs encadeadas, window functions e queries otimizadas 
+              para insights estratégicos de negócio.
+            </p>
+
+            <div class="pc-tags">
+              <span class="tag">SQL</span>
+              <span class="tag">ETL</span>
+              <span class="tag">Window Functions</span>
+              <span class="tag">CTEs</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="pc-footer">
+            <a href="https://github.com/edudatalytics/sql-analise-engajamento-clientes" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              Ver no GitHub
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTATO
+  ═══════════════════════════════════════════ -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// vamos_conversar</span>
+        <h2 class="section-title">Entre em Contato</h2>
+        <p class="section-desc">Disponível para posições júnior e projetos em Ciência de Dados</p>
+      </div>
+
+      <div class="contato-grid">
+        <!-- Info card -->
+        <div class="contato-info glass-card" data-aos="fade-right">
+          <h3>Aberto a oportunidades</h3>
+          <p>Busco posições <strong>remote-first</strong> ou híbridas em Ciência de Dados / ML Engineering onde possa construir soluções completas de ML em produção.</p>
+
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/matos-eduardo/" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon linkedin">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-value">linkedin.com/in/matos-eduardo</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/edudatalytics" target="_blank" rel="noopener" class="contact-link">
+              <div class="cl-icon github">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <span class="cl-label">GitHub</span>
+                <span class="cl-value">github.com/edudatalytics</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- CTA card -->
+        <div class="contato-cta glass-card" data-aos="fade-left">
+          <div class="cta-content">
+            <div class="cta-glow" aria-hidden="true"></div>
+            <h3>Vamos construir algo incrível juntos?</h3>
+            <p>Envie uma mensagem no LinkedIn ou explore meus projetos no GitHub.</p>
+            <div class="cta-actions">
+              <a href="https://www.linkedin.com/in/matos-eduardo/" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+                Falar no LinkedIn
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="https://github.com/edudatalytics" target="_blank" rel="noopener" class="btn btn-outline btn-lg">Ver GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">
+            <span class="logo-bracket">[</span>EM<span class="logo-bracket">]</span>
+          </span>
+          <p>Cientista de Dados · Formiga, MG</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <a href="#sobre">Sobre</a>
+          <a href="#tecnologias">Skills</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="footer-social">
+          <a href="https://github.com/edudatalytics" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/matos-eduardo/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Eduardo Matos · Feito com 💚 e muito Python</p>
+        <p class="footer-built">
+          <span class="mono">git push origin main</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
